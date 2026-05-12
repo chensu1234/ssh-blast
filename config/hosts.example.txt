@@ -1,0 +1,14 @@
+# ssh-blast hosts file examples
+# One host per line. Empty lines and # comments are ignored.
+
+# Uses current local username, port 22, and ssh-agent/default key discovery:
+server-a.example.com
+
+# Explicit user and port:
+ubuntu@server-b.example.com:2222
+
+# CSV format: host,user,port,privateKeyPath
+server-c.example.com,deploy,22,~/.ssh/id_ed25519
+
+# IPv6 addresses are supported with brackets:
+admin@[2001:db8::10]:22
